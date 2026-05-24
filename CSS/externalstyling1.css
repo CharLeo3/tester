@@ -1,0 +1,338 @@
+*{ 
+	margin: 0px; 
+}  
+
+#megamanlogo{ 
+height:250px; 
+width: 25%; 
+}  
+
+#megaman{ 
+	font-family: "Press Start 2P"; 
+	font-size: 13pt; 
+	padding: 35px;
+}  
+
+#metalman{ 
+	background-color: #e20056; 
+}  
+
+#metalmanheader{ 
+	height: 250px; 
+	width: 100%; 
+	display: flex; 
+	font-family: "Press Start 2P"; 
+	color: rgb(228, 228, 228); 
+	background:url(images/mmgradiant.jpg)no-repeat;
+	background-size: cover;
+}  
+
+#airman{
+	background-color: #0040e6;
+}
+
+#amsh{
+	color: #e8a900;
+	font-family: "Press Start 2P"; 
+}
+
+#amtext{
+	font-family: "Press Start 2P"; 
+	color: #000;
+}
+
+#airmanheader{ 
+	height: 250px; 
+	width: 100%; 
+	display: flex; 
+	font-family: "Press Start 2P"; 
+	color: #e8a900; 
+	background:url(images/amgradiant.jpg)no-repeat;
+	background-size: cover;
+}  
+
+#quickman{
+	background-color: #ed0660;
+}
+
+#quickmanheader{ 
+	height: 250px; 
+	width: 100%; 
+	display: flex; 
+	font-family: "Press Start 2P"; 
+	color: #e8a900; 
+	background:url(images/qmgradient.png)no-repeat;
+	background-size: cover;
+} 
+
+#qmsh{
+	color: #ffbd00;
+	font-family: "Press Start 2P"; 
+}
+
+#qmtext{
+	font-family: "Press Start 2P"; 
+	color: #030303;
+}
+
+#bossname{ 
+	height: 250px; 
+	width: 75%; 
+	align-items: center; 
+	justify-content: center; 
+	display: flex; 
+	font-size: 40px; 
+	color: #fff;
+} 
+
+#mmtext{
+	font-family: "Press Start 2P"; 
+	color: #f4b601;
+}
+
+#mmsh{
+	font-family: "Press Start 2P"; 
+	font-size: 20pt;
+	color: #dcdcdc;
+}
+
+#bubbleman{
+	background-color: #00a600;
+}
+
+#bmtext{
+	font-family: "Press Start 2P"; 
+	color: #020202;
+}
+
+#bmsh{
+	font-family: "Press Start 2P"; 
+	font-size: 20pt;
+	color: #f7f7f7;
+}
+
+#bubblemanheader{ 
+	height: 250px; 
+	width: 100%; 
+	display: flex; 
+	font-family: "Press Start 2P"; 
+	color:#f7f7f7; 
+	background:url(images/bmgradient.png)no-repeat;
+	background-size: cover;
+} 
+
+#woodmanheader{ 
+	height: 250px; 
+	width: 100%; 
+	display: flex; 
+	font-family: "Press Start 2P"; 
+	color:#f7f7f7; 
+	background:url(images/wmgradient.png)no-repeat;
+	background-size: cover;
+}
+
+#woodman{
+	background-color: #ec6418;
+}
+
+#wmtext{
+	font-family: "Press Start 2P"; 
+	color: #020202;
+}
+
+#wmsh{
+	font-family: "Press Start 2P"; 
+	font-size: 20pt;
+	color: #dab999;
+}
+
+#heatmanheader{ 
+	height: 250px; 
+	width: 100%; 
+	display: flex; 
+	font-family: "Press Start 2P"; 
+	color:#f7f7f7; 
+	background:url(images/hmgradient.png)no-repeat;
+	background-size: cover;
+}
+
+#heatman{
+	background-color: #c30037;
+}
+
+#hmtext{
+	font-family: "Press Start 2P"; 
+	color: #020202;
+}
+
+#hmsh{
+	font-family: "Press Start 2P"; 
+	font-size: 20pt;
+	color: #edae00;
+}
+
+#crashmanheader{ 
+	height: 250px; 
+	width: 100%; 
+	display: flex; 
+	font-family: "Press Start 2P"; 
+	color:#f7f7f7; 
+	background:url(images/cmgradient.png)no-repeat;
+	background-size: cover;
+}
+
+#crashman{
+	background-color: #e32400;
+}
+
+#cmtext{
+	font-family: "Press Start 2P"; 
+	color: #eaeaea;
+}
+
+#cmsh{
+	font-family: "Press Start 2P"; 
+	font-size: 20pt;
+	color: #d6d6d6;
+}
+
+#flashmanheader{ 
+	height: 250px; 
+	width: 100%; 
+	display: flex; 
+	font-family: "Press Start 2P"; 
+	color:#f7f7f7; 
+	background:url(images/fmgradient.png)no-repeat;
+	background-size: cover;
+}
+
+#flashman{
+	background-color: #0048e8;
+}
+
+#fmtext{
+	font-family: "Press Start 2P"; 
+	color: #e8e8e8;
+}
+
+#fmsh{
+	font-family: "Press Start 2P"; 
+	font-size: 20pt;
+	color: #dddddd;
+}
+
+#bossselect{ 
+	background-color: #0071Ef; 
+}  
+
+#bossselectheader{ 
+	background-color: #0071Ef; 
+	height: 50px; 
+	width: 100%; 
+	position: relative; 
+	top: 30px; 
+}  
+
+#tophalfheader, #bottomhalfheader{ 
+	height: 4px; 
+	width: 100%; 
+	border-top: solid 2.65px white;
+	border-bottom: solid 2.65px white; 
+}  
+
+#tophalfheader{ 
+	border-top: solid 3.25px white; 
+}  
+
+#bottomhalfheader{ 
+	border-top: solid 3.25px white; 
+}  
+
+#textcontentheader{ 
+	height: 24px; 
+	width: 30%; 
+	position: absolute; 
+	top: 0px; 
+	left: 33.3%; 
+	z-index: 1; 
+	font-size: 24px; 
+	color: white; 
+	letter-spacing: 1.25px; 
+	background-color: #0071EF; 
+	align-items: center; 
+	justify-content: center; 
+	display: flex; 
+	font-family: "Press Start 2P"; 
+}  
+
+#bossselectfirstrow{ 
+	height: 50px; 
+	width: 100%; 
+	background-color: #0071EF; 
+	position: reletive; 
+	top: 90px; 
+}  
+
+#skinny, #think{ 
+	width: 100%; 
+	background-color: #00EBDE; 
+	margin: 4px; 
+}  
+
+#skinny{
+	height: 2.2px; 
+	margin-top: 2.75px; 
+	margin-bottom: 2.75px; 
+}  
+
+#thick{ 
+	height: 24px; 
+}  
+
+#bubblemansqare1, #airmansquare1{ 
+	height: 180px; 
+	width: 180px; 
+}  
+
+#airmansquare1{ 
+	position: absolute; 
+	top: -60px; 
+	left: 40%; 
+}  
+
+#bubblemansqare2, #airmansquare2{ 
+	height: 170px; 
+	width: 170px; 
+	background-color: cyan; 
+	border: solid 2px black; 
+	justify-content: center; 
+	align-items: center;
+	display: flex; 
+}  
+
+#bubblemansqare3, #airmansquare3{ 
+	height: 155px; 
+	width: 155px; 
+	background-color: cyan; 
+	border: solid 4px black; 
+	justify-content: center; 
+	align-items: center; 
+	display: flex; 
+}  
+
+#headshotholder{ 
+	height: 145px; 
+	width: 145px 
+	justify-content: center;
+	align-items: center; 
+	display: flex; 
+}  
+
+#bubblemanheadshot, #airmanheadshot{ 
+	height: 100%; 
+	width: 100%; 
+}  
+
+#bubblemanheadshot{
+	width: 265px;
+}                                                                                                                         
